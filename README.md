@@ -2,6 +2,19 @@
 
 Every home with rooftop solar gets an agent that forecasts, promises safely and haggles with neighbours' agents over A2A, inside limits the owner sets. Built by Team Enthos for Kodikon 6.0 on the KERC P2P Regulations 2024.
 
+## Demo
+
+**[Watch the demo video](docs/media/demo.mp4)** (MP4, 1:52, the street dashboard)
+
+<p align="center">
+  <img src="docs/media/phone-onboarding.jpg" alt="Phone app onboarding for House 14: your home gets its own energy agent" width="300">
+  &nbsp;&nbsp;
+  <img src="docs/media/phone-today.jpg" alt="Phone app Today screen for House 14: saved ₹12.23 vs BESCOM and a purchase waiting for the owner's OK" width="300">
+</p>
+
+The owner's phone app for House 14: onboarding (left), and the Today screen (right) with savings vs BESCOM
+and a purchase from neighbours waiting for the owner's OK.
+
 ## Setup and run
 
 Needs Python ≥ 3.12 and Node ≥ 20. Phones need only a browser.
