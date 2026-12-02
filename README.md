@@ -4,7 +4,9 @@ Every home with rooftop solar AND NO solar gets an AI agent that forecasts surpl
 
 ## Demo
 
-**[Watch the demo video](docs/media/demo.mp4)** (MP4, 1:52, the street dashboard)
+<a href="docs/media/demo.mp4"><img src="docs/media/demo-preview.gif" alt="Time-lapse of the 3D street dashboard: four houses trade rooftop solar from dawn to midday, through an outage and a passing cloud" width="800"></a>
+
+**[Watch the full demo video](docs/media/demo.mp4)** (MP4, 1:52). The preview above is the street dashboard at 8× speed.
 
 <p align="center">
   <img src="docs/media/phone-onboarding.jpg" alt="Phone app onboarding for House 14: your home gets its own energy agent" width="300">
@@ -261,7 +263,7 @@ hizashi/
 ├── docs/
 │   ├── BUILD_SPEC.md       Full technical specification
 │   ├── TASKS.md            Task tracker and owners
-│   └── media/              Demo video and phone app screenshots
+│   └── media/              Demo video, its GIF preview and phone app screenshots
 ├── Procfile                honcho process definitions (hub + 4 agents)
 ├── Procfile.demo           Procfile + ngrok tunnel
 ├── pyproject.toml          Python dependencies and pytest config
